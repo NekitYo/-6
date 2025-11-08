@@ -1,0 +1,21 @@
+@font-face {
+    font-family: "Harry Potter";
+    src: url("fonts/Harry\ Potter.ttf");
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Harry Potter";
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    padding: 3% 3% 0;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
